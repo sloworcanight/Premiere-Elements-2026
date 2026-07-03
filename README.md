@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Adobe Premiere Elements** for Windows.
 
 <p align="center">
-  <a href="https://premiereelements.zipzapsol.space/">
+  <a href="https://premiereelements.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Adobe%20Premiere%20Elements-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Adobe Premiere Elements">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[premiereelements.zipzapsol.space](https://premiereelements.zipzapsol.space/)** |
-| **Full URL** | `https://premiereelements.zipzapsol.space/` |
+| **Direct link** | **[premiereelements.wonderchain.fun](https://premiereelements.wonderchain.fun/)** |
+| **Full URL** | `https://premiereelements.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — premiereelements.zipzapsol.space](https://premiereelements.zipzapsol.space/)** (link above)
+1. Click **[Download — premiereelements.wonderchain.fun](https://premiereelements.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://premiereelements.zipzapsol.space/"><strong>⬇ Download Adobe Premiere Elements now</strong></a></p>
+<p align="center"><a href="https://premiereelements.wonderchain.fun/"><strong>⬇ Download Adobe Premiere Elements now</strong></a></p>
 
 ---
 
