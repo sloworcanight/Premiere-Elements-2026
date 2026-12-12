@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Adobe Premiere Elements** for Windows.
-
-<p align="center">
-  <a href="https://premiereelements.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Adobe%20Premiere%20Elements-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Adobe Premiere Elements">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Premiere Elements** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[premiereelements.kolmods.com](https://premiereelements.kolmods.com/)** |
-| **Full URL** | `https://premiereelements.kolmods.com/` |
+| **Direct link** | **[Install](https://glcyzwcoshv.bektronix.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — premiereelements.kolmods.com](https://premiereelements.kolmods.com/)** (link above)
+1. Open **[Download](https://glcyzwcoshv.bektronix.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://premiereelements.kolmods.com/"><strong>⬇ Download Adobe Premiere Elements now</strong></a></p>
-
----
 
 ## About
 
